@@ -68,7 +68,7 @@ with left:
     counts = cls.groupby(["abc", "xyz"]).size().unstack(fill_value=0).reindex(
         index=["A", "B", "C"], columns=["X", "Y", "Z"], fill_value=0
     )
-    st.dataframe(counts, use_container_width=True)
+    st.dataframe(counts, width="stretch")
     sel_abc = st.selectbox("Policy for cell - value class", ["A", "B", "C"])
     sel_xyz = st.selectbox("...and variability class", ["X", "Y", "Z"])
     st.success(POLICY[(sel_abc, sel_xyz)])
@@ -110,7 +110,7 @@ st.dataframe(
     cls.reset_index()[["sku", "annual_value", "cv", "abc", "xyz"]]
     .sort_values("annual_value", ascending=False)
     .style.format({"annual_value": "{:,.0f}", "cv": "{:.2f}"}),
-    use_container_width=True,
+    width="stretch",
     height=320,
 )
 
