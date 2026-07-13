@@ -2,6 +2,8 @@
 
 ![Python](https://img.shields.io/badge/python-3.10+-blue) ![License](https://img.shields.io/badge/license-MIT-green)
 
+🇹🇷 Türkçesi: [README.tr.md](README.tr.md)
+
 > Everyone runs the ABC analysis. The planning decisions live in the letter most teams never compute: **XYZ, the variability axis.**
 > And the textbook safety-stock formula? Set stock at μ + 1.64σ everywhere and stable (X) items deliver a **99.5%** fill rate — while volatile (Z) items deliver **82.7%**, with the cycle-service metric (**93.4%**) politely hiding the damage.
 
