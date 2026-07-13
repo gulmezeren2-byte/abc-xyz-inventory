@@ -1,5 +1,7 @@
 # ABC-XYZ Inventory — ABC is not a plan
 
+![Python](https://img.shields.io/badge/python-3.10+-blue) ![License](https://img.shields.io/badge/license-MIT-green)
+
 > Everyone runs the ABC analysis. The planning decisions live in the letter most teams never compute: **XYZ, the variability axis.**
 > And the textbook safety-stock formula? Set stock at μ + 1.64σ everywhere and stable (X) items deliver a **99.5%** fill rate — while volatile (Z) items deliver **82.7%**, with the cycle-service metric (**93.4%**) politely hiding the damage.
 
@@ -9,16 +11,16 @@ Value tells you where the money is. Variability tells you whether forecasting, b
 
 ![ABC-XYZ scatter](charts/abc_xyz_scatter.svg)
 
-The classic pareto is the easy half — in this portfolio, 15 SKUs (31%) carry 80% of the value:
+The classic Pareto is the easy half — in this portfolio, 15 SKUs (31%) carry 80% of the value:
 
 ![Pareto curve](charts/pareto_curve.svg)
 
 ## The 9-box and what to do in each cell
 
-| | **X** (CV < 0.5) | **Y** (0.5–1.0) | **Z** (CV ≥ 1.0) |
+| | **X** (CV < 0.5) | **Y** (0.5 ≤ CV < 1.0) | **Z** (CV ≥ 1.0) |
 |---|---|---|---|
 | **A** | 14 SKUs · 76.5% of value — *forecast tightly, automate, low buffer* | 1 · 3.2% — *forecast + healthy buffer* | 0 · 0% — *when it exists: don't chase forecasts; buffer or make-to-order* |
-| **B** | 9 · 13.6% — *min-max rules, little attention* | 0 | 2 · 1.7% — *buffer or longer promise dates* |
+| **B** | 9 · 13.6% — *min-max rules, little attention* | 0 · 0% | 2 · 1.7% — *buffer or longer promise dates* |
 | **C** | 3 · 1.0% — *full autopilot* | 4 · 0.8% — *simple rules* | 15 · 3.2% — *rationalize: kill, consolidate, on-demand* |
 
 Two honest notes: this synthetic portfolio has an empty A-Z cell — real portfolios are rarely so kind, and A-Z is where planning careers are made. And the C-Z corner (15 SKUs, 3.2% of value) is where planner hours go to die: the correct policy there is *less* management, not better forecasts.
@@ -65,7 +67,7 @@ The app expects monthly rows: `sku, month, qty` (optional `unit_price` — witho
 
 ## 🇹🇷 Türkçe özet
 
-ABC analizini herkes yapar; planlama kararları çoğu ekibin hiç hesaplamadığı eksende yaşar: talep oynaklığı (XYZ). Bu çalışma 48 ürünlük bir portföyü iki eksende sınıflandırıyor, ders kitabındaki emniyet stoğu formülünü her sınıfta strese sokuyor (%95 vaadi, oynak ürünlerde %82,7 dolum oranına düşüyor) ve her hücre için politika önerisi veren bir Streamlit aracı içeriyor. Veri tamamen sentetiktir.
+ABC analizini herkes yapar; planlama kararları çoğu ekibin hiç hesaplamadığı eksende yaşar: talep oynaklığı (XYZ). Bu çalışma 48 ürünlük bir portföyü iki eksende sınıflandırıyor, ders kitabındaki emniyet stoku formülünü her sınıfta strese sokuyor (%95 vaadi, oynak ürünlerde %82,7 dolum oranına düşüyor) ve her hücre için politika önerisi veren bir Streamlit aracı içeriyor. Veri tamamen sentetiktir.
 
 ## About
 
